@@ -114,8 +114,8 @@ MCP, MICT, PGD-MWAD, ESAD-CS, MA, BA, LL.B, Pub. Admin
 
 ## 📫 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aliulislam)  
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/aliulislam)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aliul19900)  
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/aliul1990)  
 [![Website](https://img.shields.io/badge/Website-TeraSoftIT.com-0A66C2?style=flat&logo=internet-explorer&logoColor=white)](https://www.TeraSoftIT.com)  
 [![Email](https://img.shields.io/badge/Email-aliul1990@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:aliul1990@gmail.com)  
 
